@@ -3,18 +3,24 @@ import Layout from '../layouts/Layout.astro'
 import Nav from '../components/nav.astro'
 import Footer from '../components/footer.astro'
 ---
+
 <Layout title="Page not found · Bao">
   <Nav />
   <main id="main">
     <div class="page-heading">
-      <p class="eyebrow">404 / Not found</p>
+      <p>404 / Not found</p>
       <h1>bludd where are you</h1>
       <p>This page wandered off. Let's get you back home.</p>
     </div>
-    <img src="https://media.tenor.com/DwUvzOBtTEUAAAAM/speed-ishowspeed.gif" alt="IShowSpeed looking confused"
-      width="300" loading="lazy" /><a class="back" href="/">&#8592;
-
-      Back to home</a>
+    <img
+      src="https://media.tenor.com/DwUvzOBtTEUAAAAM/speed-ishowspeed.gif"
+      alt="IShowSpeed looking confused"
+      width="300"
+      loading="lazy"
+    />
+    <a class="back" href="/">
+      &#8592; Back to home
+    </a>
   </main>
   <Footer />
 </Layout>
@@ -35,7 +41,7 @@ import Footer from '../components/footer.astro'
   .back {
     display: block;
     margin-top: 24px;
-    color: var(--color-puh);
+    color: var(--accent);
     font-size: 14px;
   }
 </style>

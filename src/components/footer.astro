@@ -1,68 +1,31 @@
-<footer>
-  <div><a class="wordmark" href="/">bao<span>.</span></a>
-    <p>Made with love</p>
-  </div>
-  <div class="footer-links"><a href="https://github.com/baiyo/bayo.moe/blob/master/LICENSE">AGPL v3</a><span
-      aria-hidden="true">/</span><a href="https://github.com/baiyo/bayo.moe">Source code &#8599;
-    </a><a class="sponsor" href="https://github.com/sponsors/baiyo?o=esb"><span aria-hidden="true">&#9825;
+---
+import cat from '../assets/CATT.gif'
+---
 
-      </span>Sponsor</a></div>
+<footer>
+  <img src={cat.src} alt="" transition:persist />
+  <a href="https://github.com/baiyo/bayo.moe">Source code</a>
+  <a href="https://github.com/baiyo/bayo.moe/blob/master/LICENSE">AGPL v3</a>
+  <a href="https://github.com/sponsors/baiyo?o=esb">Sponsor</a>
 </footer>
 <style>
   footer {
-    border-top: 1px solid var(--color-border);
-    padding: 28px 0 36px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 20px;
-  }
-
-  .wordmark {
-    font-size: 20px;
-    font-weight: 750;
-    letter-spacing: -.05em;
-  }
-
-  .wordmark span {
-    color: var(--color-puh);
-  }
-
-  p {
-    font-size: 11px;
-    margin-top: 4px;
-  }
-
-  .footer-links {
-    display: flex;
+    gap: clamp(12px, 3vw, 24px);
+    border-top: 1px solid var(--border);
+    padding: 16px 0;
+    font-size: 0.875rem;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 14px;
-    font-size: 11px;
-    color: var(--color-text-muted);
   }
-
-  .footer-links>span {
-    color: var(--color-border);
+  img {
+    width: 48px;
+    margin-right: auto;
+    image-rendering: pixelated;
   }
-
-  .sponsor {
-    border: 1px solid var(--color-border);
-    border-radius: 7px;
-    padding: 6px 10px;
-  }
-
-  .sponsor span {
-    color: var(--color-puh);
-    font-size: 15px;
-    margin-right: 3px;
-  }
-
-  @media (max-width: 600px) {
-    footer {
-      align-items: flex-start;
-      flex-direction: column;
-      padding-bottom: 60px;
+  @media (prefers-reduced-motion: reduce) {
+    img {
+      visibility: hidden;
     }
   }
 </style>
